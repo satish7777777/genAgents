@@ -1,0 +1,18 @@
+{
+  "name": "gen-agents",
+  "version": "1.0.0",
+  "description": "Learn about AiAgents",
+  "main": "index.js",
+    "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.11.0",
+    "dotenv": "^17.2.1",
+    "js-tiktoken": "^1.0.21",
+    "openai": "^5.16.0"
+  }
+}
